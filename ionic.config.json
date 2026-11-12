@@ -1,0 +1,7 @@
+{
+  "name": "Miproy2App",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
