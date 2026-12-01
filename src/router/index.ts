@@ -13,6 +13,26 @@ const routes: RouteRecordRaw[] = [
     name: 'Home',
     component: HomePage,
   },
+  {
+    path: '/estudiantes',
+    name: 'Estudiantes',
+    component: () => import('../views/Registros/estudiantes.vue')
+  },
+  {
+    path: '/cursos',
+    name: 'Cursos',
+    component: () => import('../views/Registros/cursos.vue'),
+  },
+  {
+    path: '/usuarios',
+    name: 'Usuarios',
+    component: () => import('../views/Registros/usuarios.vue'),
+  },
+  {
+    path: '/libros',
+    name: 'Libros',
+    component: () => import('../views/Registros/libros.vue'),
+  }
 ];
 
 const router = createRouter({
